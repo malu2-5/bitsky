@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/bitsky/static/css/main.7e1c75f7.css",
-    "main.js": "/bitsky/static/js/main.26dab502.js",
+    "main.js": "/bitsky/static/js/main.2ecc9b98.js",
     "static/media/badge.svg": "/bitsky/static/media/badge.41d53e4359eeec5ccf8c1beeca691c1c.svg",
     "static/media/banner-2.png": "/bitsky/static/media/banner-2.9f263406fc57870fc002.png",
     "static/media/email.png": "/bitsky/static/media/email.6c60f27053c827106ad8.png",
@@ -62,10 +62,10 @@
     "static/media/arrow-shape.svg": "/bitsky/static/media/arrow-shape.32e8a4afcae102fd22e7.svg",
     "static/media/arrow.svg": "/bitsky/static/media/arrow.dd50209a1398b37723e2.svg",
     "main.7e1c75f7.css.map": "/bitsky/static/css/main.7e1c75f7.css.map",
-    "main.26dab502.js.map": "/bitsky/static/js/main.26dab502.js.map"
+    "main.2ecc9b98.js.map": "/bitsky/static/js/main.2ecc9b98.js.map"
   },
   "entrypoints": [
     "static/css/main.7e1c75f7.css",
-    "static/js/main.26dab502.js"
+    "static/js/main.2ecc9b98.js"
   ]
 }
