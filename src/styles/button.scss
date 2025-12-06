@@ -1,0 +1,47 @@
+.btn-game {
+  padding: 1rem 42px;
+  transform-style: preserve-3d;
+  background: linear-gradient(180deg, #f46ef1 0%, #ab0fa1 92.59%);
+  border-radius: 12px;
+  border: 3.48px solid #ffffff33;
+  cursor: pointer;
+  font-family: "Ceviche One", cursive;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+
+  span {
+    color: #4b024a;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  &:hover {
+    transform: scale(1.05) rotate(-1deg);
+    filter: brightness(1.2);
+  }
+
+  &:active {
+    transform: scale(0.95) rotate(0deg);
+    filter: brightness(1);
+  }
+
+  @include media-breakpoint-down(md) {
+    width: 200px;
+    height: 80px;
+    font-size: 24px;
+  }
+
+  @include media-breakpoint-down(sm) {
+    width: 160px;
+    height: 60px;
+    font-size: 18px;
+  }
+
+  &.xl {
+    font-size: 34px;
+    padding: 30px 76px;
+  }
+}
